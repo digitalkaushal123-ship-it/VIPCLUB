@@ -429,7 +429,9 @@
       }
 
       if (downloadBtn) {
-        downloadBtn.addEventListener('click', startDownloadSimulation);
+        downloadBtn.addEventListener('click', () => {
+          window.location.href = 'https://vip-club.store/VIPClub.apk';
+        });
       }
       if (retryBtn) {
         retryBtn.addEventListener('click', startDownloadSimulation);
